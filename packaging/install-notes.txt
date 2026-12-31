@@ -1,0 +1,30 @@
+Hey Claude - talk to Claude out loud
+
+What you need
+- Windows 10 or 11, 64-bit, and a microphone.
+- Your own Claude account (a paid Claude plan, or an Anthropic Console account).
+- An internet connection.
+
+First start
+- A window opens in which you sign in to your Claude account. You do this once.
+- The speech models are downloaded once: about 0.5 GB, or about 3 GB on a PC with an NVIDIA
+  graphics card (a larger model plus NVIDIA's libraries). This can take a while.
+  The round icon near the clock turns grey when Hey Claude is ready.
+
+Using it
+- Say "Hey Claude" to wake it, then just talk. Say "Claude, go to sleep" to end.
+- Say "Claude, stop" to cut an answer short.
+- Right-click the round icon for the menu: mute, headset mode, start with Windows, quit.
+
+What Claude may do on your PC
+- It answers, reads files, and looks things up on the web without asking.
+- Before it changes a file or runs a command, it asks "Yes or no?" and waits for your spoken yes.
+- It can look at your screen, but only when you ask it to.
+
+Privacy
+- Your speech is recognised on your own PC; audio is never sent anywhere or saved.
+- The recognised text (and a screen picture, when you ask for one) goes to Anthropic, like a typed message to Claude.
+
+Speed
+- With an NVIDIA graphics card, speech recognition runs on the card and is fastest.
+- On other PCs it runs on the processor with a smaller model: a little slower and a little less exact.

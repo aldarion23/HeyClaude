@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.superpowers/
+.pytest_cache/
+.export-env/
+.build-env/
+build/
+dist/

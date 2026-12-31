@@ -1,0 +1,12 @@
+[project]
+name = "heyclaude"
+version = "0.1.0"
+description = "Voice conversation for Claude Code: 'Hey Claude' wakes it, 'Claude, go to sleep' stops it."
+requires-python = ">=3.14"
+dependencies = ["sounddevice", "faster-whisper", "piper-tts", "claude-agent-sdk", "pystray", "pillow", "numpy",
+                "onnxruntime-gpu[cuda,cudnn]", "pywin32", "nvidia-cublas-cu12", "nvidia-cudnn-cu12"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
