@@ -150,3 +150,13 @@ voice, speech detector, speech recognition, voice pack, Claude Code, audio devic
     .venv\Scripts\python -m pytest          # the rules, tested without microphone, GPU or Claude
     .venv\Scripts\python scripts\smoke.py mic|stt|tts|claude
     .venv\Scripts\python scripts\e2e.py     # synthesized speech through the whole chain
+
+## License
+
+Hey Claude is free, open source software under the GNU General Public License, version 3 or later
+(see `LICENSE`). You may use, change and share it; if you share a changed version, share its source
+under the same license.
+
+The parts it uses keep their own licenses. Claude Code, which the installer includes, is Anthropic's
+software and is not covered by this license; Anthropic's terms apply to it. This is an unofficial
+project, not made or endorsed by Anthropic.

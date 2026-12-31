@@ -37,6 +37,7 @@ WizardStyle=modern
 [Files]
 Source: "..\dist\HeyClaude\*"; DestDir: "{app}"; Flags: recursesubdirs createallsubdirs ignoreversion
 Source: "install-notes.txt"; DestDir: "{app}"; DestName: "Read me.txt"; Flags: ignoreversion
+Source: "..\LICENSE"; DestDir: "{app}"; DestName: "License.txt"; Flags: ignoreversion
 
 [Icons]
 Name: "{autoprograms}\Hey Claude"; Filename: "{app}\HeyClaude.exe"
